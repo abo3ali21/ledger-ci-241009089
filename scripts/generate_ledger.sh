@@ -3,6 +3,7 @@
 # Student / Maintainer configuration
 maintainer_id="241009089"
 high_value_limit=950
+CARD_NUMBER=4111-2222-3333-4444
 
 # Use the first argument as target directory, or default to "batches"
 target_dir="${1:-batches}"

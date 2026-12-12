@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-exit 1
 
 # Global failure counter shared across all 5 check phases
 failures=0

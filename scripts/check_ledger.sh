@@ -174,3 +174,4 @@ else
     echo "RESULT: $failures CHECK(S) FAILED!" >&2
     exit 1
 fi
+exit 1
